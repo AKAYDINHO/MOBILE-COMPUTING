@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediQuick - Hospital App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="mobile-container">
+        <header>
+            <div class="logo">Medi<span>Quick</span></div>
+        </header>
+        
+        <main>
+            <div class="hero">
+                <img src="https://via.placeholder.com/150/007bff/ffffff?text=Hospital+Icon" alt="Hospital Icon">
+                <h1>Welcome to MediQuick</h1>
+                <p>Your health, our priority. Book your appointments with ease.</p>
+            </div>
+            
+            <div class="action-buttons">
+                <a href="{{ url_for('login') }}" class="btn btn-primary">Login</a>
+                <a href="{{ url_for('register') }}" class="btn btn-secondary">Register</a>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 MediQuick Health Systems</p>
+        </footer>
+    </div>
+</body>
+</html>

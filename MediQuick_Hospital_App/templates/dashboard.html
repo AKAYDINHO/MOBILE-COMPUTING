@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - MediQuick</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="mobile-container">
+        <header>
+            <div class="logo">Medi<span>Quick</span></div>
+        </header>
+        
+        <main style="justify-content: flex-start; text-align: left; padding-top: 50px;">
+            <h3>Hello, {{ name }}</h3>
+            <p>What would you like to do today?</p>
+            
+            <div class="dashboard-grid">
+                <a href="{{ url_for('book') }}" style="text-decoration: none;">
+                    <div class="card">
+                        <h4>Book Appointment</h4>
+                    </div>
+                </a>
+                <a href="{{ url_for('records') }}" style="text-decoration: none;">
+                    <div class="card">
+                        <h4>My Records</h4>
+                    </div>
+                </a>
+                <div class="card">
+                    <h4>Find Doctors</h4>
+                </div>
+                <div class="card">
+                    <h4>Profile Settings</h4>
+                </div>
+            </div>
+            
+            <a href="{{ url_for('logout') }}" class="btn btn-secondary" style="margin-top: auto; width: 100%;">Logout</a>
+        </main>
+    </div>
+</body>
+</html>

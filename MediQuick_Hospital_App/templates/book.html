@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - MediQuick</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="mobile-container">
+        <header>
+            <div class="logo">Medi<span>Quick</span></div>
+        </header>
+        
+        <main>
+            <form action="{{ url_for('book') }}" method="POST" class="auth-form">
+                <h3>Book an Appointment</h3>
+                <label>Select Doctor</label>
+                <select name="doctor" required style="padding: 12px; border-radius: 10px; border: 1px solid #ddd;">
+                    <option value="Dr. Smith (General)">Dr. Smith (General)</option>
+                    <option value="Dr. Jane (Pediatrician)">Dr. Jane (Pediatrician)</option>
+                    <option value="Dr. Mike (Dentist)">Dr. Mike (Dentist)</option>
+                </select>
+                
+                <label>Date</label>
+                <input type="date" name="date" required>
+                
+                <label>Time Slot</label>
+                <input type="time" name="time" required>
+                
+                <button type="submit" class="btn btn-primary">Confirm Booking</button>
+            </form>
+        </main>
+        
+        <footer>
+            <a href="{{ url_for('dashboard') }}">Back to Dashboard</a>
+        </footer>
+    </div>
+</body>
+</html>
